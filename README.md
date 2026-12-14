@@ -6,7 +6,9 @@ Erlik Han halkın kutunu yeraltına çekti. Genç Göktürk alpi Ayaz, Tamağ'ı
 
 ## Oynamak
 
-`index.html` dosyasını bir tarayıcıda açman yeterli.
+🎮 **Tarayıcıda hemen oyna:** [fatihtezcan.github.io/kut-yolu](https://fatihtezcan.github.io/kut-yolu/)
+
+Ya da `index.html` dosyasını indirip bir tarayıcıda açman yeterli.
 
 | Tuş | Ne yapar |
 | --- | --- |
